@@ -1,4 +1,4 @@
-> O GitFlow para esse projeto contempla as seguintes branches:
+O GitFlow para esse projeto contempla as seguintes branches:
 - **Master:** Branch principal, onde estará o código de produção (nela/dela não será criado nada)
 - **Dev:** Branch que terá praticamente o mesmo código de produção (master). Dela que será criada as alterações (branches de feature, fix, refactor) para passar por pull request e code review antes de ir para a branch master
 - **Feature:** Essa branch será criada para novas implementações no projeto. 
