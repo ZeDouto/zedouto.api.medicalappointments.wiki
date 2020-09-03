@@ -1,5 +1,3 @@
-# Git Flow
-
 O GitFlow para esse projeto contempla as seguintes branches:
 - **Master:** Branch principal, onde estará o código de produção (nela/dela não será criado nada)
 - **Dev:** Branch que terá praticamente o mesmo código de produção (master). Dela que será criada as alterações (branches de feature, fix, refactor) para passar por pull request e code review antes de ir para a branch master
@@ -14,7 +12,7 @@ Nas branches **dev** e **master** existem restrições, onde em ambas não pode 
 
 Essa é a exemplificação do gitflow:
 
-```mermaid
+`mermaid
 graph LR
 Master((master)) --> Dev((dev))
 Dev --> Feature(feature/...)
@@ -24,4 +22,4 @@ Fix -- Pull Request --> Dev2
 Dev --> Refactor(refactor/...)
 Refactor -- Pull Request --> Dev2
 Dev2 -- Pull Request --> Master
-```
+`
