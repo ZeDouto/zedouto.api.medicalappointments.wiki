@@ -5,7 +5,7 @@ O GitFlow para esse projeto contempla as seguintes branches:
 - **Fix:** Essa branch será criada para ajustar problemas no projeto
 - **Refactor:** Essa branch será criada para ajustar o código (trazer melhorias),
 
-**_Tentar manter o padrão [kebab-case](https://medium.com/better-programming/string-case-styles-camel-pascal-snake-and-kebab-case-981407998841) para a criação das branches, onde os espaços são substituídos por traço (-) e tudo é escrito em minúsculo
+**_Tentar manter o padrão [kebab-case](https://medium.com/better-programming/string-case-styles-camel-pascal-snake-and-kebab-case-981407998841) para a criação das branches, onde os espaços são substituídos por traço (-) e tudo é escrito em minúsculo</p>
 Por exemplo: feature/cadastrar-usuario | fix/regra-validar-medico_**
 
 Nas branches **dev** e **master** existem restrições, onde em ambas não pode haver merge sem solicitação de pull request (ou seja, não pode ter pushes diretos e nem merges diretos na branch) e o pull request terá de passar por code review.
