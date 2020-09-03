@@ -14,6 +14,7 @@ Nas branches **dev** e **master** existem restrições, onde em ambas não pode 
 
 Essa é a exemplificação do gitflow:
 
+```mermaid
 graph TD
 Master((master)) --> Dev((dev))
 Dev --> Feature(feature/...)
@@ -23,3 +24,4 @@ Fix -- Pull Request --> Dev2
 Dev --> Refactor(refactor/...)
 Refactor -- Pull Request --> Dev2
 Dev2 -- Pull Request --> Master
+```
