@@ -14,14 +14,10 @@ Nas branches **dev** e **master** existem restrições, onde em ambas não pode 
 
 Essa é a exemplificação do gitflow:
 
-```
 graph TD
-  Master((master)) --> Dev((dev))
-  Dev --> Feature(feature/...)
-  Feature -- Pull Request --> Dev2((dev))
-  Dev --> Fix(fix/...)
-  Fix -- Pull Request --> Dev2
-  Dev --> Refactor(refactor/...)
-  Refactor -- Pull Request --> Dev2
-  Dev2 -- Pull Request --> Master
-```
+	A[Christmas] -->|Get money| B(Go shopping)
+	B --> C{Let me think}
+	C -->|One| D[Laptop]
+	C -->|Two| E[iPhone]
+	C -->|Three| F[fa:fa-car Car]
+					
