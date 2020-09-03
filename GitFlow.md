@@ -16,12 +16,12 @@ Essa é a exemplificação do gitflow:
 
 ```
 graph TD
-Master((master)) --> Dev((dev))
-Dev --> Feature(feature/...)
-Feature -- Pull Request --> Dev2((dev))
-Dev --> Fix(fix/...)
-Fix -- Pull Request --> Dev2
-Dev --> Refactor(refactor/...)
-Refactor -- Pull Request --> Dev2
-Dev2 -- Pull Request --> Master
+  Master((master)) --> Dev((dev))
+  Dev --> Feature(feature/...)
+  Feature -- Pull Request --> Dev2((dev))
+  Dev --> Fix(fix/...)
+  Fix -- Pull Request --> Dev2
+  Dev --> Refactor(refactor/...)
+  Refactor -- Pull Request --> Dev2
+  Dev2 -- Pull Request --> Master
 ```
